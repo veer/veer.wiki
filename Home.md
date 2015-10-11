@@ -7,3 +7,5 @@
   <summary>Some details</summary>
   <p>More info about the details.</p>
 </details>
+
+```test```
